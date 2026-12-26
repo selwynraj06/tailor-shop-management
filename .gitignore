@@ -1,0 +1,12 @@
+.metadata/
+.settings/
+.classpath
+.project
+.idea/
+.vscode/
+target/
+node_modules/
+build/
+application-local.properties
+Thumbs.db
+*.log
